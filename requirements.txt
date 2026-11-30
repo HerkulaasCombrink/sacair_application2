@@ -1,8 +1,9 @@
 streamlit>=1.40,<2
-numpy<2
+numpy==1.26.4
 pandas
 plotly
 trimesh
 requests
 Pillow
 mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
