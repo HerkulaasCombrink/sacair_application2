@@ -1,9 +1,8 @@
-streamlit>=1.40,<2
+streamlit==1.45.1
 numpy==1.26.4
-pandas
-plotly
-trimesh
-requests
-Pillow
-mediapipe==0.10.21
-opencv-contrib-python==4.11.0.86
+pandas==2.2.3
+plotly==6.1.2
+Pillow==11.2.1
+transformers==4.52.4
+torch==2.7.0
+torchvision==0.22.0
