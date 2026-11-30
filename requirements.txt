@@ -1,1 +1,8 @@
-
+streamlit>=1.40,<2
+numpy<2
+pandas
+plotly
+trimesh
+requests
+Pillow
+mediapipe==0.10.21
