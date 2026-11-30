@@ -1,10 +1,11 @@
-
-streamlit==1.45.1
-numpy==1.26.4
-opencv-python-headless==4.11.0.86
-plotly==6.1.2
-Pillow==11.2.1
-scipy==1.15.3
-torch==2.7.0+cpu
-torchvision==0.22.0+cpu
-timm==0.6.13
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+numpy
+pandas
+Pillow
+plotly
+opencv-python-headless
+scipy
+torch
+torchvision
+timm
