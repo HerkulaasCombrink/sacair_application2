@@ -1,0 +1,3 @@
+# SASL Vector Laboratory
+Use Python 3.11. Install `pip install -r requirements.txt`, then run `streamlit run app.py`.
+For Streamlit Community Cloud use app.py as entrypoint, Python 3.11, and commit the picker directory as well as requirements.txt. The browser needs WebGL and access to esm.sh for Three.js. Public GitHub repositories are supported; enter owner/repository and branch. Alternatively upload STL files. STL units are unspecified; photograph landmarks are estimated wrist-relative metres with Y and Z inverted for display. Photo annotation snaps to detected landmarks; mesh annotation uses ray intersections with the surface. No full mesh reconstruction from photographs. Camera permission is required. This prototype has not been browser-tested.
